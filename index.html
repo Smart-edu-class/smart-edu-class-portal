@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07549a">
+  <title>Portal Pengumuman | SMART EDU CLASS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="simulation-ribbon">SIMULASI SMART EDU CLASS • BUKAN PENGUMUMAN RESMI SNPMB</div>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">SEC</div>
+      <div>
+        <div class="brand-name">SMART EDU CLASS</div>
+        <div class="brand-sub">PORTAL PENGUMUMAN HASIL SIMULASI</div>
+      </div>
+    </div>
+    <div class="top-year">TAHUN 2026</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow">PUSAT INFORMASI HASIL SELEKSI</div>
+        <h1>Pengumuman Hasil<br>Simulasi Akademik 2026</h1>
+        <p>Masukkan nomor peserta untuk melihat hasil simulasi SMART EDU CLASS.</p>
+        <div class="hero-meta"><span class="live-dot"></span> Portal simulasi • Hasil dapat diperiksa secara mandiri</div>
+      </div>
+    </section>
+
+    <section class="search-card" id="searchPanel">
+      <div class="section-icon">⌕</div>
+      <h2>Pencarian Hasil Seleksi</h2>
+      <p class="muted">Pastikan nomor peserta yang dimasukkan sudah benar.</p>
+      <form id="searchForm">
+        <label for="participantNo">Nomor peserta</label>
+        <div class="field-row">
+          <input id="participantNo" name="participantNo" autocomplete="off" placeholder="Contoh: SEC2026001" required>
+          <button type="submit">LIHAT HASIL <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="hint">Untuk mencoba demo: <b>SEC2026001</b> (lulus) atau <b>SEC2026002</b> (belum lulus).</div>
+        <div class="error" id="errorMsg" role="alert"></div>
+      </form>
+    </section>
+
+    <section class="result-card hidden" id="resultCard" aria-live="polite">
+      <div class="result-banner" id="resultBanner">
+        <div class="result-kicker" id="resultKicker">HASIL SIMULASI</div>
+        <h2 id="resultHeadline">SELAMAT!</h2>
+        <p id="resultSubhead">Anda dinyatakan lulus simulasi.</p>
+      </div>
+      <div class="result-body">
+        <div class="verification">
+          <div class="qr-wrap"><div class="qr" id="qrCode" aria-label="Ilustrasi kode verifikasi"></div></div>
+          <div class="verification-copy">
+            <b id="verificationTitle">HASIL TERVERIFIKASI</b>
+            <span id="verificationText">Kode verifikasi demo SMART EDU CLASS</span>
+            <small>QR pada versi demo ini hanya ilustrasi, belum terhubung ke verifikasi server.</small>
+          </div>
+        </div>
+        <div class="separator"></div>
+        <div class="student-name" id="studentName"></div>
+        <div class="student-program" id="studentProgram"></div>
+        <div class="student-campus" id="studentCampus"></div>
+        <div class="details-grid">
+          <div><span>Nomor Peserta</span><strong id="detailNo"></strong></div>
+          <div><span>Tanggal Lahir</span><strong id="detailDob"></strong></div>
+          <div><span>Asal Sekolah</span><strong id="detailSchool"></strong></div>
+          <div><span>Kabupaten/Kota</span><strong id="detailCity"></strong></div>
+          <div><span>Provinsi</span><strong id="detailProvince"></strong></div>
+          <div><span>Jenis Simulasi</span><strong id="detailType"></strong></div>
+        </div>
+        <div class="encouragement hidden" id="encouragement"></div>
+        <div class="result-actions">
+          <button class="secondary-btn" id="backButton" type="button">← KEMBALI</button>
+          <button class="print-btn" id="printButton" type="button">CETAK HASIL ↗</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <b>SMART EDU CLASS</b>
+    <span>Portal simulasi pendidikan • Informasi ini bukan hasil seleksi resmi SNPMB.</span>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
